@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Websocket</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <section class="container">
+        <section class="login">
+            <h2>Login</h2>
+            <form class="login__form">
+                <input type="text" class="login__input" placeholder="Seu nome" required>
+                <button type="submit" class="login__button">Entrar</button>
+            </form>
+        </section>
+
+        <section class="chat">
+            <section class="chat__header">
+                <div class="chat__logo">
+                    <i data-lucide="messages-square"></i>
+                </div>
+                <div class="chat__group">
+                    <div class="chat__title">Grupo Geral</div>
+                    <div class="chat__users">Você</div>
+                </div>
+            </section>
+
+            <section class="chat__messages">
+
+                <!-- <div class="message--self">Hello world</div> -->
+
+                <!-- <div class="message--other">
+                    <span class="message--sender">Jefferson</span>
+                    Oi, pessoal!
+                </div> -->
+
+                <!-- <span class="message--system">
+                    Olá,<span class="message--user--system">Jefferson!</span>
+                    Seja bem-vindo(a) ao chat<i data-lucide="message-circle-heart" style="height: 0.9rem; color: #ff7f94;"></i>
+                </span> -->
+
+                <!-- <span class="message--system">
+                    <span class="message--user--system">Jefferson</span>
+                    saiu do chat <i data-lucide="log-out" style="height: 0.8rem; color: #ff4343;"></i>
+                </span> -->
+            </section>
+
+            <form class="chat__form">
+                <input type="text" class="chat__input" placeholder="Digite uma mensagem" required>
+                <button type="submit" class="chat__button">
+                    <i data-lucide="send-horizontal"></i>
+                </button>
+            </form>
+        </section>
+    </section>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src=".js/script.js"></script>
+</body>
+
+</html>
